@@ -13,8 +13,6 @@ Future<void> main() async {
   await dotenv.load(fileName: ".env");
   final supabaseUrl = dotenv.get("FLUTTER_SUPABASE_URL");
   final anonKey = dotenv.get("FLUTTER_SUPABASE_ANON_KEY");
-  print(supabaseUrl);
-  print(anonKey);
   WidgetsFlutterBinding.ensureInitialized();
   debugPrint('App starting...😀');
 
